@@ -1,0 +1,105 @@
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+  background: linear-gradient(180deg,#043b7a,#001d3d);
+  font-family: Arial, sans-serif;
+  color: #e7f7ff;
+  height:100vh;
+  padding:25px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+.container{
+  display:grid;
+  grid-template-columns:350px 1fr;
+  gap:20px;
+  width:100%;
+  max-width:1100px;
+  padding:20px;
+  background:rgba(255,255,255,0.04);
+  border-radius:16px;
+  border:1px solid rgba(255,255,255,0.05);
+  backdrop-filter:blur(10px);
+  box-shadow:0 0 30px rgba(0,180,255,0.15);
+}
+
+/* Left section */
+.left{display:flex;flex-direction:column;gap:15px}
+
+.logo{
+  width:55px;height:55px;
+  border-radius:12px;
+  background:linear-gradient(135deg,#00d1ff,#0070ff);
+  display:flex;align-items:center;justify-content:center;
+  font-weight:700;color:#02203c;
+  box-shadow:0 0 15px rgba(0,150,255,0.25);
+}
+
+.title{font-size:18px;font-weight:700}
+.subtitle{font-size:12px;color:#bfe8ff}
+
+.controls{display:flex;gap:10px}
+.search{flex:1;display:flex;gap:8px}
+
+input{
+  flex:1;padding:10px;
+  border-radius:10px;
+  border:1px solid rgba(255,255,255,0.1);
+  background:rgba(255,255,255,0.05);
+  color:white;
+}
+
+button{
+  padding:10px 12px;
+  border-radius:10px;
+  border:0;
+  font-weight:600;
+  cursor:pointer;
+  background:linear-gradient(90deg,#006cff,#00b7ff);
+  color:#002544;
+}
+
+.current{
+  display:flex;gap:15px;
+  background:rgba(255,255,255,0.05);
+  padding:15px;border-radius:12px;
+}
+.bigicon{font-size:45px}
+
+.temp{font-size:45px;font-weight:700}
+.desc{font-size:14px}
+.meta{font-size:12px;margin-top:6px;color:#cbefff}
+
+.hourly{
+  padding:10px;background:rgba(255,255,255,0.04);
+  border-radius:12px;
+}
+.hourly-list{
+  display:flex;gap:10px;margin-top:10px;overflow:auto;
+}
+.hour{
+  min-width:70px;text-align:center;
+  padding:8px;background:rgba(255,255,255,0.05);
+  border-radius:10px;
+}
+
+.map{
+  height:260px;border-radius:12px;overflow:hidden;
+  background:rgba(0,0,0,0.2);
+}
+
+.forecast{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:10px;
+}
+.day{
+  background:rgba(255,255,255,0.06);
+  padding:12px;text-align:center;
+  border-radius:12px;
+}
+
+/* Footer */
+.small{font-size:12px}
+.footer{display:flex;justify-content:space-between;margin-top:5px}

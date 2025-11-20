@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Neon Blue Weather App</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div id="app" class="container">
+    <div class="left">
+
+      <div class="brand">
+        <div class="logo">NW</div>
+        <div>
+          <div class="title">Neon Blue Weather</div>
+          <div class="subtitle">Advanced weather dashboard</div>
+        </div>
+      </div>
+
+      <div class="controls">
+        <div class="search">
+          <input id="q" type="text" placeholder="Search city…">
+          <button id="searchBtn">Search</button>
+        </div>
+
+        <button id="geoBtn">Use my location</button>
+      </div>
+
+      <div class="current">
+        <div id="icon" class="bigicon">☀️</div>
+
+        <div class="current-data">
+          <div id="location" class="loc">--</div>
+          <div id="cond" class="desc">--</div>
+
+          <div id="temp" class="temp">--°C</div>
+          <div id="feels" class="small">Feels like --</div>
+
+          <div id="meta" class="meta">
+            Humidity -- • Wind -- • Sunrise -- • Sunset --
+          </div>
+        </div>
+      </div>
+
+      <div class="hourly">
+        <div class="hour-head">
+          <div>Hourly</div>
+          <div class="small">Updated: <span id="updated">--</span></div>
+        </div>
+
+        <div id="hourlyList" class="hourly-list"></div>
+
+        <canvas id="spark" width="600" height="80"></canvas>
+      </div>
+
+      <div class="footer">
+        <div class="toggles">
+          <button id="unitBtn">°C / °F</button>
+          <button id="soundBtn">Rain Sound</button>
+        </div>
+        <div class="small">Uses OpenWeather API</div>
+      </div>
+
+    </div>
+
+    <div class="right">
+      <div class="map">
+        <iframe
+          id="mapFrame"
+          style="border:0;width:100%;height:100%"
+          srcdoc="<div style='font-size:20px;color:#9fd9ff;display:flex;align-items:center;justify-content:center;height:100%'>Map Preview</div>"
+        ></iframe>
+      </div>
+
+      <div id="forecast" class="forecast"></div>
+    </div>
+  </div>
+
+  <audio id="rainSound" loop src="assets/sounds/rain.mp3"></audio>
+
+  <script src="app.js"></script>
+</body>
+</html>
